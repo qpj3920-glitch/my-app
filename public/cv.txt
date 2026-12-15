@@ -1,0 +1,64 @@
+NARIN VONGTHONG
+Creative Technologist — spatial interfaces, real-time 3D, WebGL
+Bangkok, Thailand (GMT+7) · studio@narinv.dev · narinv.dev
+Open for select projects — Q1 2027
+
+--------------------------------------------------------------------
+
+PROFILE
+
+Creative technologist working where design, 3D and the browser meet.
+Ten years of turning flat screens into rooms you can walk around in.
+Prototypes in the browser from day one, writes shaders with fallbacks,
+budgets every scene for 16.6ms on a five-year-old phone.
+
+--------------------------------------------------------------------
+
+EXPERIENCE
+
+2022 — now   Independent practice — Bangkok
+             Spatial interfaces, real-time 3D, creative direction.
+             Clients in product, culture and architecture.
+
+2019 — 2022  Lead creative developer — Studio Fold
+             WebGL, art direction, team of five.
+             Shipped launch sites and installations for global brands.
+
+2017 — 2019  Interactive developer — Rabbit Digital
+             Campaign sites, canvas work, motion prototypes.
+
+2015 — 2017  Junior developer — Grey Thailand
+             Banners, microsites, first shaders.
+
+--------------------------------------------------------------------
+
+SELECTED WORK
+
+HALO — Spatial product OS (2025)
+     A configurable product surface rendered as a room.
+     React Three Fiber, custom GLSL, 60fps on mid-range phones.
+
+TIDAL — Ocean data memorial (2024)
+     Camera moves through time instead of showing forty years at once.
+
+MONO — Type foundry showroom (2023)
+     Specimens as physical objects on a lit shelf.
+
+ATLAS — Archive of a demolished building (2023)
+     Photogrammetry, point clouds, a walkable memory.
+
+--------------------------------------------------------------------
+
+TOOLKIT
+
+React 96 · Three.js / R3F 94 · TypeScript 92 · GLSL 86 · Blender 78
+
+--------------------------------------------------------------------
+
+ELSEWHERE
+
+github.com · are.na · read.cv
+
+--------------------------------------------------------------------
+
+References and full case studies on request.
